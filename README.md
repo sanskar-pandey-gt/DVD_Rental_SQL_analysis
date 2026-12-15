@@ -48,12 +48,40 @@ The project uses the DVD Rental sample database, a relational database containin
 
 ## Repository Structure
 
-```text
 dvd-rental-sql-analysis
 │
 ├── rental_project.sql
 └── README.md
-```
+
+## Key Business Insights
+
+### 1. Customer Behaviour
+customer tends to choose the most from the sports biographies, making it the highest grossing rental category contributing 7 percent to the overall revenue.
+
+### 2. Revenue Analysis
+The most popular category of rental happens to be sports category offering a total revenue contribution of 8 percent to the total revenue.
+
+### 3. Rental Trends
+substantial increase in third and forth month of the year 2007 but then notice a drop of over 300 percent in the total revenue.
+
+### 5. Store Performance
+although there is a very little margin between the revenues of two stores, store 2 almost always leads in terms of revenue generation making it the profitable store of the two
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Project Objective
 
