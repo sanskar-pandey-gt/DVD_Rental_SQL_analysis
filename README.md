@@ -1,5 +1,5 @@
 # DVD_Rental_SQL_analysis
-# DVD Rental Business Analysis — PostgreSQL
+
 
 ## Project Overview
 
