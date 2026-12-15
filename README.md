@@ -49,7 +49,7 @@ The project uses the DVD Rental sample database, a relational database containin
 ## Repository Structure
 
 ```text
-dvd-rental-sql-analysis/
+dvd-rental-sql-analysis
 │
 ├── rental_project.sql
 └── README.md
